@@ -1,0 +1,6 @@
+appointment_id,apppointment_date,patient_id,doctor_id,status
+A01,12-12-2026,P01,D05,Scheduled
+A02,05-12-2026,P02,D05,Scheduled
+A03,30-11-2026,P03,D03,Cancelled
+A04,28-11-2026,P04,D03,Cancelled
+A05,25-11-2026,P05,D01,Cancelled
