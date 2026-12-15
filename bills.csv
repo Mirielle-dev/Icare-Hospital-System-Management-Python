@@ -1,6 +1,6 @@
-bill_id,patient_id,amount($),status
-B01,P01,150.0,Paid
-B02,P02,200.0,Pending
-B03,P03,250.2,Paid
-B04,P04,223.0,Pending
-B05,P05,86.0,Paid
+bill_id,bill_date,patient_id,amount($),status
+B01,12-12-2026,P01,150.0,Paid
+B02,05-12-2026,P02,200.0,Pending
+B03,03-12-2026,P03,250.2,Paid
+B04,30-11-2026,P04,223.0,Pending
+B05,28-11-2026,P05,86.0,Paid
